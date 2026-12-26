@@ -1,0 +1,31 @@
+{
+  "name": "prism",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node standalone.mjs",
+    "preview": "vite preview",
+    "test": "esbuild simulate.ts --bundle --platform=node --outfile=sim.cjs && node sim.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/noto-serif-sc": "^6.0.0",
+    "@phosphor-icons/react": "^2.1.10",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.180.0",
+    "gsap": "^3.15.1",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.180.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6",
+    "zustand": "^5.1.1"
+  },
+  "private": true
+}
