@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://github.com/3elmy/prism/raw/refs/heads/main/Prism.html"><img src="docs/cover.jpg" width="100%" alt="折光之境 PRISM · 拾光者站在晨光中的悬浮宫殿前。点击封面下载离线游戏"></a>
+  <a href="https://github.com/3elmy/prism/releases/latest/download/Prism.html"><img src="docs/cover.jpg" width="100%" alt="折光之境 PRISM · 拾光者站在晨光中的悬浮宫殿前。点击封面下载离线游戏"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/3elmy/prism/raw/refs/heads/main/Prism.html"><strong>下载游戏</strong></a> · <a href="docs/atlas.jpg">十关星图</a> · <a href="#play">玩法</a> · <a href="#build">开发</a>
+  <a href="https://github.com/3elmy/prism/releases/latest/download/Prism.html"><strong>下载游戏</strong></a> · <a href="https://github.com/3elmy/prism/releases/latest">发行版</a> · <a href="docs/atlas.jpg">星图</a> · <a href="#play">玩法</a> · <a href="#build">开发</a>
 </p>
 
 <p align="center">
@@ -53,7 +53,7 @@
 
 ## 开始旅程
 
-下载《折光之境》的单文件版 [Prism.html](Prism.html)，用支持 WebGL 2 的 Chrome 或 Edge 打开即可离线游玩。若进入 GitHub 文件预览页，点击 **Download raw file** 保存文件。想直接看某一关，可以从首页右下角的**天空星图**进入。
+从[最新发行版](https://github.com/3elmy/prism/releases/latest)下载 [Prism.html](https://github.com/3elmy/prism/releases/latest/download/Prism.html)，用支持 WebGL 2 的 Chrome 或 Edge 打开即可离线游玩。想直接看某一关，可以从首页右下角的**天空星图**进入。
 
 <details>
 <summary><strong>第一次出发</strong>　·　行走、转动建筑与修复道路</summary>
@@ -99,13 +99,13 @@
 <details>
 <summary><strong>启动静态网页</strong>　·　使用仓库内已构建的版本</summary>
 
-下载并解压仓库，在项目根目录运行以下命令。
+下载 [Prism-Web.zip](https://github.com/3elmy/prism/releases/latest/download/Prism-Web.zip) 并解压，在包含 `index.html` 的目录运行以下命令。
 
 ```sh
-python -m http.server 4180 --bind 127.0.0.1 --directory dist
+python -m http.server 4180 --bind 127.0.0.1
 ```
 
-打开 [本机游戏](http://127.0.0.1:4180/)。部署到静态服务器时，复制整个 [dist](dist/) 目录中的内容，保留目录结构。
+打开 [本机游戏](http://127.0.0.1:4180/)。如果下载的是源码，可以进入 [dist](dist/) 目录执行同一条命令。部署到静态服务器时请保留 `assets` 等目录结构。
 
 </details>
 
